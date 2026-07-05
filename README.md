@@ -1,4 +1,12 @@
-# 🛒 End-to-End Cloud Data Engineering, Analytics & Machine Learning Platform
+#  End-to-End Cloud Data Engineering, Analytics & Machine Learning Platform on AWS, Snowflake, dbt, Databricks and Power BI
+
+---
+
+
+
+> A complete cloud-native data platform that transforms raw e-commerce data into production-ready analytical datasets, machine learning models, and executive dashboards using modern Data Engineering, Data Science, and Business Intelligence technologies.
+
+---
 
 <p align="center">
 
@@ -25,13 +33,7 @@
 
 </p>
 
----
 
-# 🛒 End-to-End Cloud Data Engineering, Analytics & Machine Learning Platform on AWS, Snowflake, dbt, Databricks and Power BI
-
-> A complete cloud-native data platform that transforms raw e-commerce data into production-ready analytical datasets, machine learning models, and executive dashboards using modern Data Engineering, Data Science, and Business Intelligence technologies.
-
----
 
 ## 📖 Project Overview
 
